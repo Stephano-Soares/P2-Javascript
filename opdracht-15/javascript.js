@@ -22,7 +22,7 @@ function klik() {
 function reset() {
     aantal = 0;
     aantalElement.textContent = ("je hebt " + aantal + " redbull's ");
-    if (aantal > 0){
+    if (aantal > -1){
     aantalElement.style.color = "green";
     }
     if (aantal > 2  ){
